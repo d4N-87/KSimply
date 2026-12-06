@@ -102,6 +102,8 @@ Per eseguire KSimply sul tuo computer locale, segui questi passaggi:
 3.  **Crea e popola il database locale:** `npm run db:seed`
 4.  **Avvia il server di sviluppo:** `npm run dev`
 
+Su Windows, dopo i passaggi 2 e 3, puoi avviare il server facendo doppio clic su `Start KSimply.bat`. Si aprirà anche il browser predefinito.
+
 L'applicazione sarà disponibile su `http://localhost:5173`.
 
 ### 🇬🇧 English
@@ -116,6 +118,8 @@ To run KSimply on your local machine, follow these steps:
 2.  **Install dependencies:** `npm install`
 3.  **Create and seed the local database:** `npm run db:seed`
 4.  **Start the development server:** `npm run dev`
+
+On Windows, after steps 2 and 3, double-click `Start KSimply.bat` to start the server and open your default browser.
 
 The application will now be available at `http://localhost:5173`.
 
